@@ -1,0 +1,102 @@
+@page {
+  size: A4;
+  margin: 13mm 14mm 12mm;
+}
+
+:root {
+  --ink: #17212d;
+  --muted: #354456;
+  --forest: #173a64;
+  --line: #7295bc;
+}
+
+body {
+  background: #fff;
+  font: 9.4pt/1.24 Arial, "Helvetica Neue", sans-serif;
+}
+
+.wrap { width: 100%; }
+.page-intro, .web-only { display: none; }
+p { max-width: none; }
+
+.print-header {
+  display: block;
+  margin: 0 0 9pt;
+  text-align: center;
+}
+
+.print-header h1 {
+  color: var(--forest);
+  font: bold 22pt/1.08 Arial, "Helvetica Neue", sans-serif;
+  letter-spacing: 0;
+}
+
+.print-subtitle {
+  margin-top: 3pt;
+  font-weight: bold;
+}
+
+.print-contact {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1pt 0;
+  margin-top: 4pt;
+  font-size: 8.7pt;
+}
+
+.print-contact > * { padding-inline: 5pt; }
+.print-contact > * + * { border-left: .5pt solid #8692a1; }
+.print-contact a, .entry .text-link, .cv-projects a { color: #245589; }
+
+.editorial {
+  padding: 5pt 0 1.5pt;
+  border: 0;
+}
+
+.editorial h2 {
+  margin: 0 0 5pt;
+  padding-bottom: 2pt;
+  border-bottom: .6pt solid var(--line);
+  color: var(--forest);
+  font: bold 11pt/1.18 Arial, "Helvetica Neue", sans-serif;
+  letter-spacing: .035em;
+  text-transform: uppercase;
+}
+
+.entry { padding: 0; }
+.entry + .entry { margin-top: 5pt; border: 0; }
+.entry-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 12pt; }
+
+.entry h3 {
+  color: var(--ink);
+  font: bold 9.7pt/1.22 Arial, "Helvetica Neue", sans-serif;
+  letter-spacing: 0;
+}
+
+.entry .entry-date {
+  order: 0;
+  flex: none;
+  margin: 0;
+  color: var(--forest);
+  font: bold 9.2pt/1.22 Arial, "Helvetica Neue", sans-serif;
+}
+
+.entry p, details p, details ul { margin-top: 1.6pt; }
+.entry .affiliation { margin-top: 1pt; color: var(--muted); font: italic 9.3pt/1.22 Arial, "Helvetica Neue", sans-serif; }
+.entry .text-link { padding: 0; margin-top: 2pt; font-size: 9.2pt; }
+.entry details, .courses { width: auto; max-width: none; margin-top: 1pt; }
+details ul, .cv-projects { padding-left: 12pt; }
+details li + li, .cv-projects li + li { margin-top: 1.3pt; }
+.cv-projects li { break-inside: avoid; }
+
+.skill-list > div {
+  display: block;
+  padding: 0;
+  margin: 0 0 2pt;
+}
+
+.skill-list dt, .skill-list dd { display: inline; }
+.skill-list dt::after { content: ": "; }
+.courses { border: 0; padding-top: 2pt; break-inside: avoid; }
+.courses[open] summary { display: block; padding: 0; font-size: 10pt; font-weight: bold; cursor: auto; }

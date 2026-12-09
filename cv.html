@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Academic CV of Vishwa Hatwalne. Education, research and professional experience, projects, and skills.">
+  <meta name="theme-color" content="#f6f7f0">
+  <title>CV · Vishwa Hatwalne</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="cv-print.css" media="print">
+  <script src="site.js" defer></script>
+</head>
+<body class="cv-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html">Vishwa Hatwalne</a>
+      <nav aria-label="Main navigation">
+        <a href="cv.html" aria-current="page">CV</a>
+        <a href="work.html">Work</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <header class="wrap page-intro">
+      <h1>Curriculum vitae</h1>
+      <p>Vishwa Hatwalne · M.Sc. in Data Science · Germany</p>
+      <p class="cv-email"><a href="mailto:direct2vishwa@gmail.com">direct2vishwa@gmail.com</a></p>
+      <div class="cv-actions">
+        <nav class="section-nav" aria-label="On this page">
+          <a href="#education">Education</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#skills">Skills</a>
+        </nav>
+        <a class="text-link" href="vishwa-hatwalne-cv.pdf" download>Download CV (PDF)</a>
+      </div>
+    </header>
+    <header class="print-header">
+      <h1>Vishwa Hatwalne</h1>
+      <p class="print-subtitle">M.Sc. in Data Science</p>
+      <p class="print-contact">
+        <span>Germany</span>
+        <a href="mailto:direct2vishwa@gmail.com">direct2vishwa@gmail.com</a>
+        <a href="https://github.com/vishgit19">github.com/vishgit19</a>
+        <a href="https://www.linkedin.com/in/vishwa-hatwalne-b1467b166">LinkedIn</a>
+        <a href="https://scholar.google.com/citations?user=2d0SSuMAAAAJ">Google Scholar</a>
+      </p>
+    </header>
+    <section id="education" class="wrap section editorial" aria-labelledby="education-title">
+      <div class="section-side">
+        <h2 id="education-title">Education</h2>
+      </div>
+      <div class="entries">
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>M.Sc. in Data Science</h3>
+            <p class="entry-date">Apr 2023 – Dec 2026</p>
+          </div>
+          <p class="affiliation">Technische Universität Braunschweig · Germany</p>
+          <p>Final grade 2.0. My coursework included pattern recognition, neural networks, statistics, continuous optimisation, and data science in biomedicine.</p>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>B.Tech. in Computer Science and Engineering</h3>
+            <p class="entry-date">Jul 2018 – Jul 2022</p>
+          </div>
+          <p class="affiliation">Vellore Institute of Technology · Chennai, India</p>
+          <p>CGPA 8.28/10. My undergraduate work included computer vision for leaf freshness and early experiments with respiratory audio.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="wrap section editorial" aria-labelledby="experience-title">
+      <div class="section-side">
+        <h2 id="experience-title">Experience</h2>
+        <p>Research and engineering in industry and at university.</p>
+      </div>
+      <div class="entries">
+        <article class="entry" id="thesis-role">
+          <div class="entry-heading">
+            <h3>Industrial Master’s Thesis</h3>
+            <p class="entry-date">Jan – Nov 2026</p>
+          </div>
+          <p class="affiliation">Huawei Research Center · Düsseldorf, Germany</p>
+          <p>Worked with TU Braunschweig’s Institute for Application Security on <em>Leveraging Multimodal Transformers for Malware Detection, Classification and Behavior Explanation</em>.<span class="web-only"> <a href="work.html#thesis">Research overview</a>.</span></p>
+          <details>
+            <summary>Methods and evaluation</summary>
+            <ul>
+              <li>Built reproducible pipelines for collecting files, extracting static features, and representing sandbox observations as behaviour graphs.</li>
+              <li>Used a tabular Transformer, an edge-conditioned graph encoder, and reciprocal cross-attention to compare and combine static and behavioural evidence.</li>
+              <li>Fine-tuned a Qwen-based decoder with LoRA and evaluated explanations against capability evidence. The strongest input configuration reached 0.698 FActScore.</li>
+            </ul>
+          </details>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Data Science Intern</h3>
+            <p class="entry-date">May – Oct 2025</p>
+          </div>
+          <p class="affiliation">Huawei Nuremberg Research Center · Nuremberg, Germany</p>
+          <p>Estimated lithium-ion battery state of charge with sequence models, physical dynamics, and offline reinforcement learning. I tested how well the methods transferred to batteries we had never trained on.</p>
+          <details>
+            <summary>Methods and evaluation</summary>
+            <ul>
+              <li>Built a PyTorch BiLSTM with temporal attention and a leave-one-battery-family-out benchmark across four domains, with group-aware splits and train-only scaling.</li>
+              <li>Developed hybrid physics-informed models and a weak-supervision pipeline that derived over 1,000 physical state anchors from about 146 million unlabelled field observations.</li>
+              <li>Implemented TD3+BC to adapt a classical estimator. The best adaptation reached about 1.45% mean absolute state-of-charge error on an unseen trajectory.</li>
+            </ul>
+          </details>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Student Research Assistant</h3>
+            <p class="entry-date">Oct 2024 – Apr 2025</p>
+          </div>
+          <p class="affiliation">Deep Learning Lab, TU Braunschweig · Braunschweig, Germany</p>
+          <p>Worked on an explainable AI challenge. I evaluated where image explanations pointed and how predictions changed when relevant regions were added or removed.</p>
+          <details>
+            <summary>Methods</summary>
+            <p>Used insertion and deletion curves and the pointing game to evaluate visual explanations.</p>
+          </details>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Data Science Working Student</h3>
+            <p class="entry-date">Oct 2023 – Apr 2025</p>
+          </div>
+          <p class="affiliation">Ingenieurbüro Dr.-Ing. Eugen Koch · Braunschweig, Germany</p>
+          <p>Built a real-time Python pipeline that follows breathing cycles from a sensor patch and predicts ventilator trigger points as samples arrive.</p>
+          <details>
+            <summary>Methods and evaluation</summary>
+            <ul>
+              <li>Detected peaks, troughs, and triggers with derivative-based state transitions and adaptive thresholds derived from earlier breathing cycles.</li>
+              <li>Built a PyQtGraph labelling tool and interactive Plotly views. Evaluated timing errors, missed triggers, and early or late detections against reference annotations.</li>
+              <li>Experimented with RAPIDS random forests and Keras models for respiratory time series, and collaborated on sensor calibration and feedback-loop design.</li>
+            </ul>
+          </details>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Student Research Assistant</h3>
+            <p class="entry-date">May – Nov 2024</p>
+          </div>
+          <p class="affiliation">Institute for Communications Technology, TU Braunschweig · Braunschweig, Germany</p>
+          <p>Improved German children’s speech recognition for BesserLesen, a reading app that gives children pronunciation feedback.</p>
+          <details>
+            <summary>Methods and evaluation</summary>
+            <p>Fine-tuned Kaldi models, reduced word error rate by 0.3 points through language-model tuning and feature extraction, and analysed errors with decoding graphs and phoneme alignments.</p>
+          </details>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Student Research Assistant</h3>
+            <p class="entry-date">Oct 2023 – Apr 2024</p>
+          </div>
+          <p class="affiliation">Institute for Particle Technology, TU Braunschweig · Braunschweig, Germany</p>
+          <p>Built a Detectron2 pipeline to detect nanoparticles in scanning electron microscopy images and extract particle size and shape distributions.</p>
+          <details>
+            <summary>Methods and integration</summary>
+            <p>Supported TorchScript export for integration with laboratory instruments so the detections could feed downstream analysis.</p>
+          </details>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Software Engineer</h3>
+            <p class="entry-date">Jul 2022 – Mar 2023</p>
+          </div>
+          <p class="affiliation">DHL IT Services · Chennai, India</p>
+          <p>Developed Python backend components for a global warehouse management platform and helped build the infrastructure to train and deploy models.</p>
+          <details>
+            <summary>Engineering and deployment</summary>
+            <ul>
+              <li>Built Kubeflow Pipelines on Kubernetes, packaging training, evaluation, and deployment stages as Docker containers.</li>
+              <li>Tracked experiments and model versions with MLflow, contributed to Airflow workflows, and wrote pytest and unittest suites for continuous integration.</li>
+            </ul>
+          </details>
+        </article>
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Data Science Intern</h3>
+            <p class="entry-date">Feb – Jul 2022</p>
+          </div>
+          <p class="affiliation">DHL IT Services · Chennai, India</p>
+          <p>Built CatBoost models for shipment-fraud detection and created the Oracle SQL database behind them.</p>
+          <details>
+            <summary>Data and deployment</summary>
+            <p>Built shipment-data ingestion and enrichment pipelines, cut processing runtime by 70% with pandas and NumPy vectorisation, and helped put model outputs into production.</p>
+          </details>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap section editorial" aria-labelledby="cv-projects-title">
+      <div class="section-side"><h2 id="cv-projects-title">Projects</h2></div>
+      <div class="entries">
+        <ul class="cv-projects">
+          <li><a href="work.html#reposentinel">RepoSentinel</a> · Reviewing AI-generated code changes</li>
+          <li><a href="work.html#chartqa">Chart question answering</a> · Vision-language fine-tuning</li>
+          <li><a href="work.html#camus">CAMUS</a> · Cardiac ultrasound segmentation</li>
+          <li><a href="work.html#fuel-prices">French fuel prices</a> · Measuring rival stations’ response to a discount</li>
+          <li><a href="work.html#disclosurelab">DisclosureLab</a> · Release rules for AI agents</li>
+          <li><a href="work.html#respiratory-audio">Respiratory audio</a> · A notebook using the Coswara dataset</li>
+          <li><a href="work.html#code-scanner">Agentic Secure Code Repair</a> · Static analysis with reviewable patches</li>
+          <li><a href="work.html#sentiment">Sentiment analysis with an LSTM</a> · A text classification demo</li>
+        </ul>
+      </div>
+    </section>
+    <section id="publications" class="wrap section editorial" aria-labelledby="cv-publications-title">
+      <div class="section-side"><h2 id="cv-publications-title">Publication</h2></div>
+      <div class="entries">
+        <article class="entry">
+          <h3>A Novel Method to Detect Freshness and Edibility of Betel Leaves Using Convolutional Neural Networks</h3>
+          <p><strong>Vishwa Hatwalne</strong>, Ankit Gundewar, Siddhant Shenoy, Fedrick Francisco Pereira Neto and Malathi G.</p>
+          <p><em>New Frontiers in Communication and Intelligent Systems</em>, pp. 517–523.</p>
+          <a class="text-link" href="https://www.publications.scrs.in/chapter/pdf/view/163">Read the chapter</a>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section editorial" aria-labelledby="recognition-title">
+      <div class="section-side">
+        <h2 id="recognition-title">Recognition</h2>
+      </div>
+      <div class="entries">
+        <article class="entry">
+          <div class="entry-heading">
+            <h3>Second prize, Huawei TechArena Nuremberg</h3>
+            <p class="entry-date">2024</p>
+          </div>
+          <p class="affiliation">Team 404NotFound · €4,000 team award</p>
+          <p>With Riya Ahuja and Akarshan Kapoor, I built a battery state-of-charge estimator that combined boosted trees with signal filtering and classical estimation. Working on it made me want to understand how models behave when batteries and operating conditions change.</p>
+          <a class="text-link" href="https://www.linkedin.com/posts/vishwa-hatwalne-b1467b166_404notfound-techarena-activity-7282694390223896576-m7-l">Read my post</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="wrap section editorial skills" aria-labelledby="skills-title">
+      <div class="section-side"><h2 id="skills-title">Skills</h2></div>
+      <div class="entries">
+        <dl class="skill-list">
+          <div><dt>Machine learning</dt><dd>PyTorch, scikit-learn, TensorFlow/Keras, CatBoost, LightGBM, Detectron2, sequence modelling, offline RL, vision and language models, graph learning.</dd></div>
+          <div><dt>Language models</dt><dd>Hugging Face Transformers, LoRA and QLoRA, LangGraph, retrieval-augmented generation, structured outputs, and claim-level evaluation.</dd></div>
+          <div><dt>Software and data</dt><dd>Python, SQL, C++, R, pandas, NumPy, Polars, SciPy, DuckDB, Git, Linux, FastAPI, Pydantic, pytest, Kaldi, Plotly, PyQtGraph, matplotlib.</dd></div>
+          <div><dt>Deployment</dt><dd>Docker, Kubernetes, Kubeflow, MLflow, Airflow, GitHub Actions, continuous integration and model monitoring.</dd></div>
+          <div><dt>Evaluation</dt><dd>Held-out-domain benchmarks, leakage-aware splits, ablations, bootstrap confidence intervals, error analysis, experimental design and record linkage.</dd></div>
+          <div><dt>Languages</dt><dd>English (C1), German (A2).</dd></div>
+        </dl>
+        <details class="courses">
+          <summary>Courses and certificates</summary>
+          <ul>
+            <li>Coursera · Analyze Datasets and Train ML Models using AutoML, Applied Social Network Analysis in Python, and Interactivity with JavaScript</li>
+            <li>Qwiklabs · Data Science and Machine Learning Track on Google Cloud</li>
+            <li>HackerRank · Java (Basic) and Python (Basic)</li>
+            <li>Udemy · Machine Learning Hands on using R and Python, and Python and Django Full Stack Web Developer Bootcamp</li>
+          </ul>
+        </details>
+      </div>
+    </section>
+
+  </main>
+  <footer class="wrap site-footer">
+    <a href="index.html">Home</a>
+    <a href="work.html">Work</a>
+    <a href="index.html#contact">Contact</a>
+  </footer>
+</body>
+</html>

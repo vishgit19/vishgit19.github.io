@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vishwa Hatwalne’s research, independent projects, and publication.">
+  <meta name="theme-color" content="#f6f7f0">
+  <title>Work · Vishwa Hatwalne</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="index.html">Vishwa Hatwalne</a>
+      <nav aria-label="Main navigation">
+        <a href="cv.html">CV</a>
+        <a href="work.html" aria-current="page">Work</a>
+        <a href="index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <header class="page-intro">
+      <h1>Work</h1>
+      <nav class="section-nav" aria-label="On this page">
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Publication</a>
+      </nav>
+    </header>
+
+    <section id="research" class="work-section" aria-labelledby="research-title">
+      <h2 id="research-title">Research</h2>
+      <article id="batteries" class="work-entry">
+        <p class="metadata">Huawei Nuremberg Research Center · 2025</p>
+        <h3>Estimating how much charge is left</h3>
+        <p>The charge left in a battery has to be estimated from measurements like voltage and current. I built models that use those readings over time and tested them on battery families that were left out of training. I wanted to see how much the predictions changed when the battery itself changed.</p>
+        <details>
+          <summary>Methods and results</summary>
+          <p>I trained a bidirectional LSTM with temporal attention and evaluated it across four battery families. I also used offline reinforcement learning to adapt a classical estimator. That approach reached about 1.45% mean absolute state-of-charge error on one unseen trajectory. For a separate weak-supervision pipeline, I derived over 1,000 reference points from about 146 million unlabelled field observations.</p>
+        </details>
+      </article>
+      <article id="thesis" class="work-entry">
+        <p class="metadata">Master’s thesis · Huawei Research Center and TU Braunschweig · 2026</p>
+        <h3>Understanding what a suspicious file does</h3>
+        <p>A file can look harmless when you inspect it but do something unexpected when you run it. I trained a model to use both views. Then I checked whether its written explanations could be traced back to evidence from each file.</p>
+        <details>
+          <summary>Methods and results</summary>
+          <p>I built DUET, pairing static features with observed behaviour for 185,881 Windows files. My model, MalCross, combined a Transformer for static features with a graph encoder for behaviour. It reached 67.46% macro F1 across eight behaviour classes, 12.56 points above the strongest baseline in my comparison. I also adapted a Qwen-based language model and evaluated its explanations one claim at a time, with a best FActScore of 0.698.</p>
+          <p><em>Leveraging Multimodal Transformers for Malware Detection, Classification and Behavior Explanation</em> is the full thesis title.</p>
+        </details>
+      </article>
+      <article class="work-entry">
+        <p class="metadata">Institute for Communications Technology, TU Braunschweig · 2024</p>
+        <h3>Helping a reading app understand children</h3>
+        <p>I worked on BesserLesen, a German reading app that listens as children read aloud and gives them pronunciation feedback. I tuned its speech recognition and looked at which sounds and words the system mixed up.</p>
+        <details>
+          <summary>Methods and results</summary>
+          <p>I used Kaldi and looked at decoding graphs and phoneme alignments to analyse recognition errors. Language-model tuning and feature extraction reduced word error rate by 0.3 points.</p>
+        </details>
+      </article>
+    </section>
+
+    <section id="projects" class="work-section" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Projects</h2>
+        <a class="text-link" href="https://github.com/vishgit19?tab=repositories">All GitHub repositories</a>
+      </div>
+      <article id="reposentinel" class="work-entry">
+        <p class="metadata">Open-source project · 2026</p>
+        <h3>RepoSentinel</h3>
+        <p>I built a tool that proposes code fixes, shows the results of tests and automated checks, and asks a person to approve the change. Comparing five versions helped me see when those checks gave us too much confidence.</p>
+        <a class="text-link" href="https://github.com/vishgit19/RepoSentinel">View RepoSentinel on GitHub</a>
+      </article>
+      <div class="project-list">
+        <article id="chartqa" class="work-entry">
+          <h3>Can a model read a chart?</h3>
+          <p>I took a model that can read images and text and trained it to answer questions about charts.</p>
+          <details>
+            <summary>Methods and results</summary>
+            <p>I fine-tuned Qwen3-VL-8B on 15,000 ChartQA examples with QLoRA. Accuracy increased from 84.68% to 85.24% across 2,500 test questions, allowing for small numerical errors.</p>
+          </details>
+        </article>
+        <article id="camus" class="work-entry">
+          <h3><a href="https://github.com/vishgit19/camus-segmentation">Outlining the heart in ultrasound images</a></h3>
+          <p>I trained a model to trace structures in ultrasound images of the heart and compared its outlines with the reference annotations.</p>
+          <details>
+            <summary>Methods and results</summary>
+            <p>The first U-Net reached 0.815 Dice across 50 test patients. A follow-up ensemble reached 0.914 on the same patients during development.</p>
+          </details>
+        </article>
+        <article id="fuel-prices" class="work-entry">
+          <h3><a href="https://github.com/vishgit19/france-fuel-price-war">How do stations respond to a fuel discount?</a></h3>
+          <p>I used about five million price records from France to see whether nearby competitors cut prices after a major chain did. I found no detectable local price cut among mainland rivals, while one competing network in Corsica nearly matched it.</p>
+        </article>
+        <article id="disclosurelab" class="work-entry">
+          <h3>DisclosureLab</h3>
+          <p>A small offline experiment on which information an AI assistant is allowed to share. I tested a separate rule that checks whether an answer can leave a private workspace.</p>
+          <details>
+            <summary>Methods and results</summary>
+            <p>I tested a deterministic release rule across all 3,072 executions of a bounded protocol model.</p>
+          </details>
+        </article>
+        <article id="respiratory-audio" class="work-entry">
+          <h3><a href="https://github.com/vishgit19/Covid-detection-using-cough">Learning from cough and breath sounds</a></h3>
+          <p>One of my first machine learning notebooks explored audio features in the Coswara dataset. It started an interest in respiratory signals that I later took into my sensor work.</p>
+        </article>
+        <article id="code-scanner" class="work-entry">
+          <h3><a href="https://github.com/vishgit19/agentic-secure-code-repair">Agentic Secure Code Repair</a></h3>
+          <p>A lightweight Python scanner that flags risky patterns in code, explains its findings, and previews changes for a developer to review.</p>
+        </article>
+        <article id="sentiment" class="work-entry">
+          <h3><a href="https://github.com/vishgit19/Sentiment_Analysis_using_LSTM">Sentiment analysis with an LSTM</a></h3>
+          <p>A small web demo that classifies typed text as positive, negative, or neutral.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="publications" class="work-section" aria-labelledby="publications-title">
+      <h2 id="publications-title">Publication</h2>
+      <article class="work-entry">
+        <h3><a href="https://www.publications.scrs.in/chapter/pdf/view/163">A Novel Method to Detect Freshness and Edibility of Betel Leaves Using Convolutional Neural Networks</a></h3>
+        <p>We used images to identify which leaves were fresh. This was my first published work in computer vision.</p>
+        <p class="metadata">Vishwa Hatwalne, Ankit Gundewar, Siddhant Shenoy, Fedrick Francisco Pereira Neto and Malathi G. <em>New Frontiers in Communication and Intelligent Systems</em>, pp. 517–523.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <a href="index.html">Home</a>
+    <a href="cv.html">Full CV</a>
+    <a href="index.html#contact">Contact</a>
+  </footer>
+</body>
+</html>
