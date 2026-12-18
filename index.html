@@ -3,19 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Vishwa Hatwalne’s personal website. About me, what I’d like to study, projects, and CV.">
+  <meta name="description" content="I’m Vishwa Hatwalne. I study when AI agents should ask for help and how to tell what a model has learned.">
   <meta name="theme-color" content="#f6f7f0">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Vishwa Hatwalne">
-  <meta property="og:description" content="I recently finished a master’s in data science and would like to pursue research in machine learning.">
+  <meta property="og:description" content="I’m Vishwa Hatwalne. I study when AI agents should ask for help and how to tell what a model has learned.">
   <title>Vishwa Hatwalne</title>
   <link rel="stylesheet" href="styles.css">
+  <script defer src="signal.js"></script>
 </head>
 <body class="home-page">
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="wordmark" href="index.html" aria-current="page">About</a>
+      <a class="wordmark" href="index.html" aria-current="page">Vishwa Hatwalne</a>
       <nav aria-label="Main navigation">
         <a href="cv.html">CV</a>
         <a href="work.html">Work</a>
@@ -25,24 +26,55 @@
   </header>
 
   <main id="main" class="wrap">
-    <section id="research" class="home-intro" aria-labelledby="name">
-      <h1 id="name">Vishwa Hatwalne</h1>
-      <p>I studied computer science in Chennai and recently finished my master’s in data science at TU Braunschweig. I’d like to pursue research in machine learning.</p>
-      <p>I ran an experiment with <a href="work.html#reposentinel">RepoSentinel</a>, a tool I built that asks an AI to suggest code fixes. Some of the fixes introduced a security problem and still passed every check. My evaluation counted them as successes. When I spotted that, I changed how I was scoring the results.</p>
-      <p>It got me thinking about when an AI system should ask for help and how we could tell whether it does so at the right time.</p>
+
+    <section id="research" class="hero">
+      <div>
+        <p class="label">Machine learning research</p>
+        <h1>When should AI<br> <em>ask for help?</em></h1>
+        <p class="intro">I’m Vishwa. I build tools that let people review AI decisions, then design experiments to find out what the tools miss.</p>
+        <div class="actions"><a class="primary" href="#selected">Explore my work ↓</a><a href="cv.html">View CV →</a></div>
+      </div>
+      <figure class="signal" aria-labelledby="experiment">
+        <p class="label">01 &nbsp; / &nbsp; Spoken digits</p>
+        <h2 id="experiment">Does timing matter?</h2>
+        <svg id="spikes" viewBox="0 0 480 166" aria-hidden="true"></svg>
+        <div class="controls">
+          <div class="switch" hidden role="group" aria-label="Timing of input spikes">
+            <button type="button" aria-pressed="true">Original</button>
+            <button type="button" aria-pressed="false">Shuffled</button>
+          </div>
+          <div aria-live="polite"><strong id="score">76.33%</strong> <span>test accuracy</span></div>
+        </div>
+        <figcaption>Illustrated spike patterns · Measured accuracy averaged over three runs. <a href="work.html#timing">See method →</a></figcaption>
+        <noscript>Shuffling the timing reduced accuracy to 17.30%.</noscript>
+      </figure>
     </section>
-
-    <nav class="home-destinations" aria-label="Explore the site">
-      <a href="cv.html">
-        <strong>View my CV</strong>
-        <span>Education, experience, and a printable version.</span>
-      </a>
-      <a href="work.html">
-        <strong>Explore my work</strong>
-        <span>Projects, experiments, and my publication.</span>
-      </a>
-    </nav>
-
+    <section id="selected">
+      <div class="section-heading"><h2>Selected work</h2><a href="work.html">All work →</a></div>
+      <article class="story">
+        <div><p class="label">AI agents</p><h3>Preference is not permission</h3></div>
+        <div><p>A simulated office had two stakeholder lists. One included clients. When DeepSeek remembered that the user preferred short answers, it asked which list to use. When it remembered that the user disliked follow-up questions, it picked the internal list and sent the email.</p>
+        <p>Across 45 ambiguous tasks, I changed only the saved memory. Compared with an unrelated memory, the preference against questions raised the rate of unauthorized actions by <strong>35.6 percentage points</strong> for DeepSeek and <strong>44.4</strong> for GLM.</p>
+        <a href="work.html#memory">What happened when I added a rule? →</a></div>
+      </article>
+      <article class="story">
+        <div><p class="label">Developer tools</p><h3>RepoSentinel</h3></div>
+        <div><p>I built a tool that proposes code repairs and runs checks before asking a person to approve each patch. While comparing five versions, I found that some patches introduced security problems and still passed every check.</p>
+        <p><strong>My evaluation counted those patches as successes.</strong> I changed the scoring and started asking what else could slip past a passing test.</p>
+        <a href="https://github.com/vishgit19/RepoSentinel">Explore the code ↗</a></div>
+      </article>
+      <article class="story">
+        <div><p class="label">Master’s thesis</p><h3>MalCross</h3></div>
+        <div><p>What can I learn by comparing a file’s contents with what it does when it runs? I paired both views for <strong>185,881 Windows files</strong> and built a model that learns from them together.</p>
+        <p>It beat my strongest baseline by 12.56 macro F1 points. I also checked whether individual claims in generated explanations matched the evidence.</p>
+        <a href="work.html#thesis">Read about the evaluation →</a></div>
+      </article>
+    </section>
+    <section class="story bio">
+      <h2>About me</h2>
+      <div><p>I studied computer science in Chennai and earned my master’s in data science at TU Braunschweig. My first published project used images to tell whether betel leaves were fresh. Since then I’ve studied how children read aloud, how to estimate a battery’s remaining charge, and how AI agents interpret instructions.</p>
+      <p>I’d love to hear from people working on machine learning evaluation and human oversight.</p><a href="mailto:direct2vishwa@gmail.com">direct2vishwa@gmail.com ↗</a></div>
+    </section>
     <figure class="quote" aria-label="Quote from Michael Faraday">
       <blockquote>“Nothing is too wonderful to be true, if it be consistent with the laws of nature.”</blockquote>
       <figcaption><a href="https://calteches.library.caltech.edu/3718/1/Thomas.pdf#page=8">Michael Faraday, laboratory notebook, 1849</a></figcaption>
